@@ -1,0 +1,22 @@
+{
+  "name": "protonium",
+  "owner": {
+    "name": "Protonium",
+    "email": "dybovalex@gmail.com"
+  },
+  "metadata": {
+    "description": "Protonium plugin marketplace - AI agents and productivity tools for Claude.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "axiomcore",
+      "source": {
+        "source": "github",
+        "repo": "protonium-labs/axiomcore-plugin"
+      },
+      "description": "Personal project & routine management agent: enforced structure, plan-approve-execute discipline, wiki memory, optional voice/brand/todos/dev-planning modules.",
+      "category": "productivity"
+    }
+  ]
+}
