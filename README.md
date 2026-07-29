@@ -12,7 +12,7 @@ Official plugin marketplace of **Protonium** — AI agents and productivity tool
 
 | Plugin | Install | Description |
 | :--- | :--- | :--- |
-| [AxiomCore](https://github.com/protonium-labs/axiomcore-plugin) | `/plugin install axiomcore@protonium` | Personal project & routine management agent: enforced structure, plan → approve → execute discipline, wiki memory, modular voice/brand/todos/dev-planning. [Workspace template](https://github.com/protonium-labs/axiomcore-template). |
+| [AxiomCore](https://github.com/protonium-labs/axiomcore-plugin) | `/plugin install axiomcore@protonium` | Dedicated project management agent for professional and personal use: enforced structure, plan → approve → execute discipline, agile or WBS-based project creation, wiki memory, modular voice/brand/todos/dev-planning. [Workspace template](https://github.com/protonium-labs/axiomcore-template). |
 
 ## License
 

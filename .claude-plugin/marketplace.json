@@ -15,7 +15,7 @@
         "source": "github",
         "repo": "protonium-labs/axiomcore-plugin"
       },
-      "description": "Personal project & routine management agent: enforced structure, plan-approve-execute discipline, wiki memory, optional voice/brand/todos/dev-planning modules.",
+      "description": "Dedicated project management agent for professional and personal use: enforced structure, plan-approve-execute discipline, agile or WBS-based project creation, wiki memory, optional voice/brand/todos/dev-planning modules.",
       "category": "productivity"
     }
   ]
