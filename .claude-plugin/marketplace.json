@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Protonium plugin marketplace - AI agents and productivity tools for Claude.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -17,6 +17,15 @@
       },
       "description": "Dedicated project management agent for professional and personal use: enforced structure, plan-approve-execute discipline, agile or WBS-based project creation, wiki memory, optional voice/brand/todos/dev-planning modules.",
       "category": "productivity"
+    },
+    {
+      "name": "axiombuild",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/protonium-labs/axiombuild-plugin.git"
+      },
+      "description": "Implementation agent for coding projects: reads a feature document, implements it one task at a time, verifies against its acceptance criteria, and records each feature in a structured changelog matched to its commit. Refuses to guess - ambiguity stops the work and produces a question. Pairs with AxiomCore, which plans the features.",
+      "category": "development"
     }
   ]
 }
